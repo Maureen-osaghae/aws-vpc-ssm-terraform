@@ -1,1 +1,13 @@
 .terraform/
+# Ignore Terraform state and cache
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*.override.tf
+*.override.tf.json
+terraform.tfvars
+.terraform.lock.hcl
+.terraform/
