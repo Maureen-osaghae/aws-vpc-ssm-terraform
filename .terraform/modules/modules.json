@@ -1,0 +1,1 @@
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"SSM","Source":"./Modules/ssm","Dir":"Modules/ssm"},{"Key":"ec2_private1","Source":"./Modules/ec2","Dir":"Modules/ec2"},{"Key":"ec2_public1","Source":"./Modules/ec2","Dir":"Modules/ec2"},{"Key":"lab_vpc","Source":"./Modules/vpc","Dir":"Modules/vpc"},{"Key":"ssm","Source":"./Modules/ssm","Dir":"Modules/ssm"}]}
